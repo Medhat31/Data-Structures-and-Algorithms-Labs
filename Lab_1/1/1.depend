@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765035866 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 1\1\main.cpp
+	<iostream>
+	"LinkedList.h"
+
+1765035344 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 1\1\include\linkedlist.h
+	"Node.h"
+	<iostream>
+
+1765019007 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 1\1\include\node.h
+	<iostream>
+

@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1765136495 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 2\2\main.cpp
+	<iostream>
+	"ShiftingQueue.h"
+
+1765136483 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 2\2\include\shiftingqueue.h
+	<iostream>
+	"linkedList.h"
+
+1765136326 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 2\2\include\linkedlist.h
+	<iostream>
+	"Node.h"
+
+1765131816 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 2\2\include\node.h
+

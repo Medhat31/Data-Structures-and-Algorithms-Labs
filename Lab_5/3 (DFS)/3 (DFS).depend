@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1765746461 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 5\3 (dfs)\main.cpp
+	<iostream>
+	<vector>
+	<stack>
+

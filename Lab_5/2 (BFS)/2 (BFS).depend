@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1765742406 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 5\2 (bfs)\main.cpp
+	<iostream>
+	<vector>
+	<queue>
+

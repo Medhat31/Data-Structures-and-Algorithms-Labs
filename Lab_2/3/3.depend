@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1765142973 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 2\3\main.cpp
+	<iostream>
+	"CircularQueue.h"
+
+1765142945 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 2\3\include\circularqueue.h
+	<iostream>
+

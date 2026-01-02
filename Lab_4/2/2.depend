@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1765628892 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\2\main.cpp
+	<iostream>
+	"Node.h"
+	"AVL.h"
+
+1765628053 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\2\include\node.h
+	<iostream>
+
+1765628798 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\2\include\avl.h
+	<iostream>
+	"Node.h"
+
