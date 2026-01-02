@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1765610379 source:e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\1 (bst)\main.cpp
+	<iostream>
+	<string>
+	"BST.h"
+	"Employee.h"
+
+1765627950 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\1 (bst)\include\bst.h
+	<iostream>
+	"Node.h"
+	"Employee.h"
+
+1765609244 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\1 (bst)\include\node.h
+	<iostream>
+	"Employee.h"
+
+1765609951 e:\iti\documents\06 - data structures & algorithms\labs_mysol\lab 4\1 (bst)\include\employee.h
+	<string>
+
